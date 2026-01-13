@@ -1,0 +1,306 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "11tts",
+  "title": "11TTS",
+  "description": "ElevenLabs TTS",
+  "icon": "extension-icon.svg",
+  "author": "TerryBerk",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "categories": [
+    "Productivity",
+    "System"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "speak-selection",
+      "title": "Speak Selected Text",
+      "description": "Convert selected text to speech using ElevenLabs",
+      "mode": "no-view"
+    },
+    {
+      "name": "speak-clipboard",
+      "title": "Speak Clipboard",
+      "description": "Convert clipboard content to speech using ElevenLabs",
+      "mode": "no-view"
+    },
+    {
+      "name": "player",
+      "title": "Audio Player",
+      "description": "Control text-to-speech playback with advanced controls",
+      "mode": "view",
+      "disabledByDefault": true
+    },
+    {
+      "name": "check-balance",
+      "title": "Check Credits",
+      "description": "View your ElevenLabs character usage and limits",
+      "mode": "view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ttsProvider",
+      "type": "dropdown",
+      "required": true,
+      "title": "Provider",
+      "description": "Select TTS Provider",
+      "default": "elevenlabs",
+      "data": [
+        {
+          "title": "ElevenLabs",
+          "value": "elevenlabs"
+        },
+        {
+          "title": "OpenAI",
+          "value": "openai"
+        },
+        {
+          "title": "PlayAI",
+          "value": "playai"
+        },
+        {
+          "title": "Local (PyTorch)",
+          "value": "local"
+        }
+      ]
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "ElevenLabs API Key",
+      "description": "Required if using ElevenLabs",
+      "placeholder": "xi-..."
+    },
+    {
+      "name": "voiceId",
+      "type": "dropdown",
+      "required": false,
+      "title": "ElevenLabs Voice",
+      "description": "Select a voice for ElevenLabs",
+      "default": "21m00Tcm4TlvDq8ikWAM",
+      "data": [
+        {
+          "title": "Rachel (American, calm)",
+          "value": "21m00Tcm4TlvDq8ikWAM"
+        },
+        {
+          "title": "Drew (American, news)",
+          "value": "29vD33N1CtxCmqQRPOHJ"
+        },
+        {
+          "title": "Clyde (American, deep)",
+          "value": "2EiwWnXFnvU5JabPnv8n"
+        },
+        {
+          "title": "Mimi (Australian, child)",
+          "value": "zrHiDhphv9ZnVXBqCLjz"
+        },
+        {
+          "title": "Emily (American, calm)",
+          "value": "LcfcDJNUP1GQjkzn1xUU"
+        },
+        {
+          "title": "Antoni (American, well-rounded)",
+          "value": "ErXwobaYiN019PkySvjV"
+        },
+        {
+          "title": "Elli (American, emotional)",
+          "value": "MF3mGyEYCl7XYWbV9V6O"
+        },
+        {
+          "title": "Josh (American, deep)",
+          "value": "TxGEqnHWrfWFTfGW9XjX"
+        },
+        {
+          "title": "Arnold (American, crisp)",
+          "value": "VR6AewLTigWg4xSOukaG"
+        },
+        {
+          "title": "Adam (American, deep)",
+          "value": "pNInz6obpgDQGcFmaJgB"
+        },
+        {
+          "title": "Sam (American, rasp)",
+          "value": "yoZ06aMxZJJ28mfd3POQ"
+        },
+        {
+          "title": "Custom Voice ID",
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "name": "customVoiceId",
+      "type": "textfield",
+      "required": false,
+      "title": "EL Custom Voice ID",
+      "description": "Enter your custom Voice ID if 'Custom Voice ID' is selected",
+      "placeholder": "e.g. 21m00Tcm4TlvDq8ikWAM"
+    },
+    {
+      "name": "modelId",
+      "type": "dropdown",
+      "required": false,
+      "title": "ElevenLabs Model",
+      "description": "Select a model for ElevenLabs",
+      "default": "eleven_multilingual_v2",
+      "data": [
+        {
+          "title": "Eleven Multilingual v2",
+          "value": "eleven_multilingual_v2"
+        },
+        {
+          "title": "Eleven Turbo v2",
+          "value": "eleven_turbo_v2"
+        },
+        {
+          "title": "Eleven Turbo v2.5",
+          "value": "eleven_turbo_v2_5"
+        },
+        {
+          "title": "Eleven Monolingual v1",
+          "value": "eleven_monolingual_v1"
+        }
+      ]
+    },
+    {
+      "name": "openaiApiKey",
+      "type": "password",
+      "required": false,
+      "title": "OpenAI API Key",
+      "description": "Required if using OpenAI",
+      "placeholder": "sk-..."
+    },
+    {
+      "name": "openaiVoice",
+      "type": "dropdown",
+      "required": false,
+      "title": "OpenAI Voice",
+      "description": "Select a voice for OpenAI",
+      "default": "alloy",
+      "data": [
+        {
+          "title": "Alloy",
+          "value": "alloy"
+        },
+        {
+          "title": "Echo",
+          "value": "echo"
+        },
+        {
+          "title": "Fable",
+          "value": "fable"
+        },
+        {
+          "title": "Onyx",
+          "value": "onyx"
+        },
+        {
+          "title": "Nova",
+          "value": "nova"
+        },
+        {
+          "title": "Shimmer",
+          "value": "shimmer"
+        }
+      ]
+    },
+    {
+      "name": "openaiModel",
+      "type": "dropdown",
+      "required": false,
+      "title": "OpenAI Model",
+      "description": "Select a model for OpenAI",
+      "default": "tts-1",
+      "data": [
+        {
+          "title": "TTS-1 (Standard)",
+          "value": "tts-1"
+        },
+        {
+          "title": "TTS-1 HD (High Quality)",
+          "value": "tts-1-hd"
+        }
+      ]
+    },
+    {
+      "name": "playaiApiKey",
+      "type": "password",
+      "required": false,
+      "title": "PlayAI API Key",
+      "description": "Required if using PlayAI",
+      "placeholder": "ak-..."
+    },
+    {
+      "name": "playaiUserId",
+      "type": "textfield",
+      "required": false,
+      "title": "PlayAI User ID",
+      "description": "Required if using PlayAI",
+      "placeholder": "User ID"
+    },
+    {
+      "name": "playaiVoice",
+      "type": "textfield",
+      "required": false,
+      "title": "PlayAI Voice ID",
+      "description": "Voice ID for PlayAI",
+      "placeholder": "s3://..."
+    },
+    {
+      "name": "localUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Local Server URL",
+      "description": "URL for local PyTorch server",
+      "default": "http://localhost:8000/tts",
+      "placeholder": "http://localhost:8000/tts"
+    },
+    {
+      "name": "stability",
+      "type": "textfield",
+      "required": false,
+      "title": "EL Stability",
+      "description": "Value between 0.0 and 1.0",
+      "default": "0.5",
+      "placeholder": "0.5"
+    },
+    {
+      "name": "similarityBoost",
+      "type": "textfield",
+      "required": false,
+      "title": "EL Similarity Boost",
+      "description": "Value between 0.0 and 1.0",
+      "default": "0.75",
+      "placeholder": "0.75"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.103.6",
+    "@raycast/utils": "^1.17.0",
+    "axios": "^1.13.2",
+    "fs-extra": "^11.3.2"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.4",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "22.13.10",
+    "@types/react": "19.0.10",
+    "eslint": "^9.22.0",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\`prepublishOnly\\` script and rerun \\`npm publish\\` again.\\nIf you wanted to publish it to the Raycast Store instead, use \\`npm run publish\\` instead.\\n\\n\" && exit 1",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}

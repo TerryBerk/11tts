@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="105" fill="#000000"/>
+  
+  <!-- Left Column (Abstract '1') -->
+  <rect x="161" y="120" width="70" height="70" rx="12" fill="white"/>
+  <rect x="161" y="210" width="70" height="110" rx="12" fill="white"/>
+  <rect x="161" y="340" width="70" height="50" rx="12" fill="white"/>
+  
+  <!-- Right Column (Abstract '1') -->
+  <rect x="281" y="120" width="70" height="50" rx="12" fill="white"/>
+  <rect x="281" y="190" width="70" height="120" rx="12" fill="white"/>
+  <rect x="281" y="330" width="70" height="60" rx="12" fill="white"/>
+</svg>
